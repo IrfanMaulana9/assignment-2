@@ -13,8 +13,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Theater App',
-      // Menonaktifkan debug banner yang tampak seperti garis hitam
-      debugShowCheckedModeBanner: false, // <--- PERBAIKAN UTAMA
+      debugShowCheckedModeBanner: false, 
       theme: ThemeData(
         useMaterial3: true,
         fontFamily: 'Poppins',
